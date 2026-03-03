@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piseth Panhavorn | Fullstack Developer</title>
+    <meta name="description"
+        content="Professional portfolio of Piseth Panhavorn, showcasing high-impact projects in TypeScript, Java, and C++.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="scroll-progress"></div>
+    <canvas id="bg-canvas"></canvas>
+
+    <nav id="navbar">
+        <a href="#" class="logo">P<span class="gradient-text">P</span></a>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Work</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="hero-content container">
+            <h1 class="fade-in">Hi, I'm <span class="gradient-text">Piseth Panhavorn</span>. <br>I am a <span
+                    id="typing-text" class="gradient-text"></span></h1>
+            <p class="fade-in"
+                style="margin: 2rem 0; font-size: 1.4rem; max-width: 800px; margin-left: auto; margin-right: auto;">
+                A passionate developer specializing in building scalable systems and intuitive interfaces across
+                TypeScript, Java, and C++.
+            </p>
+            <div class="hero-buttons fade-in"
+                style="display: flex; gap: 20px; justify-content: center; margin-top: 3rem;">
+                <a href="#projects" class="btn primary magnetic">Explore My Work</a>
+                <a href="https://github.com/vorn69" target="_blank" class="btn secondary magnetic">GitHub Profile</a>
+                <a href="#" class="btn secondary magnetic">Download CV</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="container">
+        <div class="section-title">
+            <h2>About <span class="gradient-text">Me</span></h2>
+            <p>Combining technical rigour with creative design.</p>
+        </div>
+        <div class="glass about-container">
+            <div class="about-image">
+                <img src="(1).png" alt="Piseth Panhavorn">
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>My Expertise</h3>
+                    <p style="margin-top: 1rem;">
+                        I focus on delivering high-quality software solutions, from enterprise-level Java systems to
+                        high-performance C++ logic and modern TypeScript web applications.
+                    </p>
+                    <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <span class="badge">TypeScript</span>
+                        <span class="badge">Java</span>
+                        <span class="badge">C++</span>
+                        <span class="badge">UI/UX Design</span>
+                        <span class="badge">Backend Systems</span>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h3 class="gradient-text">9+</h3>
+                        <p>Open Repositories</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="gradient-text">3+</h3>
+                        <p>Core Languages</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="gradient-text">5+</h3>
+                        <p>Complex Systems</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="gradient-text">100%</h3>
+                        <p>Commitment</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="container">
+        <div class="section-title">
+            <h2>Professional <span class="gradient-text">Services</span></h2>
+            <p>Tailored solutions for modern digital challenges.</p>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
+            <div class="glass service-card">
+                <span class="material-symbols-outlined"
+                    style="font-size: 3rem; color: var(--accent-primary);">terminal</span>
+                <h3>Software Systems</h3>
+                <p>Developing robust, low-level logic and high-performance backend systems using Java and C++.</p>
+            </div>
+            <div class="glass service-card">
+                <span class="material-symbols-outlined"
+                    style="font-size: 3rem; color: var(--accent-primary);">web</span>
+                <h3>Web Architecture</h3>
+                <p>Building scalable, modern web applications with React, TypeScript, and premium UI/UX design.</p>
+            </div>
+            <div class="glass service-card">
+                <span class="material-symbols-outlined"
+                    style="font-size: 3rem; color: var(--accent-primary);">psychology</span>
+                <h3>AI & Matching</h3>
+                <p>Implementing sophisticated matching algorithms and AI-driven data processing for career-tech
+                    platforms.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="container">
+        <div class="section-title">
+            <h2>Technical <span class="gradient-text">Skills</span></h2>
+            <p>My toolkit for digital craftsmanship.</p>
+        </div>
+        <div class="skills-grid"
+            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+            <div class="skill-category">
+                <h3><span class="gradient-text">◈</span> Frontend</h3>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 90%;"></div><span>TypeScript / React</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 85%;"></div><span>CSS / UI Design</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3><span class="gradient-text">◈</span> Backend</h3>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 88%;"></div><span>Java / Spring</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 82%;"></div><span>C++ Development</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3><span class="gradient-text">◈</span> Infrastructure</h3>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 75%;"></div><span>Docker / CI/CD</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 80%;"></div><span>Database Management</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <div class="section-title">
+            <h2>Featured <span class="gradient-text">Projects</span></h2>
+            <p>A showcase of my recent engineering achievements.</p>
+        </div>
+
+        <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="web">Web Dev</button>
+            <button class="filter-btn" data-filter="system">System Logic</button>
+            <button class="filter-btn" data-filter="uxui">UX/UI</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+            <div class="project-card glass" data-category="web">
+                <img src="nextrole_thumb.png" alt="NextRole">
+                <div class="project-content">
+                    <span class="badge">TypeScript</span>
+                    <h3>NextRole</h3>
+                    <p>A premium job search platform with advanced filtering and matching logic.</p>
+                    <div class="match-gauge-container">
+                        <div class="match-gauge-fill" style="width: 0%"></div>
+                        <span class="match-score-text">Initializing match...</span>
+                    </div>
+                    <div style="display: flex; gap: 15px; margin-top: 1rem;">
+                        <a href="https://nextroleuserweb.netlify.app/jobs.html" target="_blank"
+                            class="project-link">Live Demo →</a>
+                        <a href="https://github.com/vorn69/Web_Design-NextRole" target="_blank"
+                            class="project-link">Source Code</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card glass" data-category="system">
+                <img src="parking_system_thumb.png" alt="Parking System">
+                <div class="project-content">
+                    <span class="badge">Java / Swing</span>
+                    <h3>Parking V1 & UI</h3>
+                    <p>Comprehensive park management system with real-time status tracking.</p>
+                    <div class="match-gauge-container">
+                        <div class="match-gauge-fill" style="width: 0%"></div>
+                        <span class="match-score-text">Initializing match...</span>
+                    </div>
+                    <a href="https://github.com/vorn69/Parking_V1-" target="_blank" class="project-link">View Repository
+                        →</a>
+                </div>
+            </div>
+            <div class="project-card glass" data-category="uxui">
+                <img src="unipath_thumb.png" alt="UniPath UX/UI">
+                <div class="project-content">
+                    <span class="badge">UX/UI Design</span>
+                    <span class="badge">Figma</span>
+                    <h3>UniPath</h3>
+                    <p>A comprehensive university pathfinder and academic roadmap platform designed for student success.
+                    </p>
+                    <div class="match-gauge-container">
+                        <div class="match-gauge-fill" style="width: 0%"></div>
+                        <span class="match-score-text">Initializing match...</span>
+                    </div>
+                    <a href="https://www.figma.com/proto/mhBpM2Hk1HOM4FNDz8ibis/UniPath?node-id=0-1" target="_blank"
+                        class="project-link">View Prototype →</a>
+                </div>
+            </div>
+            <div class="project-card glass" data-category="system">
+                <img src="pos_system_thumb.png" alt="POS System">
+                <div class="project-content">
+                    <span class="badge">Java</span>
+                    <h3>POS System</h3>
+                    <p>Sales management and inventory tracking for commercial retail.</p>
+                    <div class="match-gauge-container">
+                        <div class="match-gauge-fill" style="width: 0%"></div>
+                        <span class="match-score-text">Initializing match...</span>
+                    </div>
+                    <a href="https://github.com/vorn69/POS-System-" target="_blank" class="project-link">View Repository
+                        →</a>
+                </div>
+            </div>
+            <div class="project-card glass" data-category="system">
+                <img src="cpp_project_thumb.png" alt="C++ Parking Logic">
+                <div class="project-content">
+                    <span class="badge">C++</span>
+                    <h3>Car-Parking Logic</h3>
+                    <p>Low-level high-performance logic for automated parking systems.</p>
+                    <div class="match-gauge-container">
+                        <div class="match-gauge-fill" style="width: 0%"></div>
+                        <span class="match-score-text">Initializing match...</span>
+                    </div>
+                    <a href="https://github.com/vorn69/C-Car-Parking-System" target="_blank" class="project-link">View
+                        Repository →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container" style="max-width: 800px;">
+        <div class="section-title">
+            <h2>Let's <span class="gradient-text">Collaborate</span></h2>
+            <p>Reach out for projects, inquiries, or just to say hi.</p>
+        </div>
+        <div class="glass" style="padding: 3rem;">
+            <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" id="contact-form">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="btn primary magnetic" style="width: 100%;">Connect with Piseth</button>
+            </form>
+        </div>
+    </section>
+
+    <footer style="padding: 4rem 0; text-align: center; border-top: 1px solid var(--glass-border); margin-top: 4rem;">
+        <p>&copy; 2026 Piseth Panhavorn. Powered by Propofio.</p>
+    </footer>
+
+    <button id="scroll-top" class="btn primary magnetic" title="Go to top">↑</button>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
